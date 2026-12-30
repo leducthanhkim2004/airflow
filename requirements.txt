@@ -1,0 +1,5 @@
+--constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.11.2/constraints-3.12.txt"
+apache-airflow-providers-amazon==9.22.0
+PyYAML==6.0.3
+apache-airflow==2.11.2
+pytest==8.2.1

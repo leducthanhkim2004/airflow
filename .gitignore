@@ -1,0 +1,11 @@
+.venv*/
+.airflow*/
+.env
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+.aws-sam/
+.aws-local.mk
+*.yml
